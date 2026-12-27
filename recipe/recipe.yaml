@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: ludic
-  version: "1.5.0"
+  version: "1.5.1"
   python_min: "3.14"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 8abc2bb22d8095b874b595a078ea3f7c939219c4799eba8eea116f8a6ba2350b
+  sha256: 1d385aa7b37ada279284abcadbd87a763ea98bf8a62fec2bc7e25077180d30e2
 
 build:
   number: 0
